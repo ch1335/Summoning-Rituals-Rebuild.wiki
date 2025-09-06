@@ -17,7 +17,8 @@ ServerEvents.recipes(event => {
         .sacrifice("pig",2)
         .weather("clear")
         .dayTime("any")
-})```
+})
+```
 
 ## event
 
@@ -30,4 +31,5 @@ NativeEvents.onEvent(AltarPaperToStartEvent, event => {
 //fire when altar is about to finish
 NativeEvents.onEvent(AltarAboutToFinishEvent, event => {
 
-})```
+})
+```
