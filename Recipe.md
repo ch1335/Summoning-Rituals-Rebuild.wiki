@@ -33,6 +33,11 @@ NativeEvents.onEvent(AltarPaperToStartEvent, event => {
 
 //fire when altar is about to finish
 NativeEvents.onEvent(AltarAboutToFinishEvent, event => {
+    
+    // the entities paper to spawn
+    event.getEntities()
 
+    // the item entities paper to spawn
+    event.getItemEntities()
 })
 ```
