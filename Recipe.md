@@ -20,7 +20,7 @@ ServerEvents.recipes(event => {
 })
 ```
 
-## event
+## Event
 
 ```
 //fire when altar is paper to start
