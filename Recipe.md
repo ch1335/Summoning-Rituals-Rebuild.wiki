@@ -18,3 +18,17 @@ ServerEvents.recipes(event => {
         .weather("clear")
         .dayTime("any")
 })```
+
+## event
+
+```
+//fire when altar is paper to start
+NativeEvents.onEvent(AltarPaperToStartEvent, event => {
+
+})
+
+//fire when altar is about to finish
+NativeEvents.onEvent(AltarAboutToFinishEvent, event => {
+
+})
+```
