@@ -5,18 +5,21 @@
 ServerEvents.recipes(event => {
     //start with a catalyst
     event.recipes.summoning_rituals.altar("beef")
-        .input(Item.of("diamond").withCount(2))
-
-        .itemOutput(new ItemOutputBuilder(Item.of("gold_ingot").withCount(10)))
-        .itemOutput(new ItemOutputBuilder(Item.of("iron_ingot").withCount(10)).spread(new BlockPos(10, 2, 10)))
-
-        .mobOutput(new EntityOutputBuilder("zombie", 10))
-        .mobOutput(new EntityOutputBuilder("villager", 10).spread(new BlockPos(10, 2, 10)))
-
-        .blockBelow("furnace", { "lit": "true" })
-        .sacrifice("pig",2)
-        .weather("clear")
-        .dayTime("any")
+        .input(Item.of("diamond").withCount(2))//require
+        // the item output
+        .itemOutput(new ItemOutputBuilder(Item.of("gold_ingot").withCount(10)))//optional
+        .itemOutput(new ItemOutputBuilder(Item.of("iron_ingot").withCount(10)).spread(new BlockPos(10, 2, 10)))//optional
+        // the mob output
+        .mobOutput(new EntityOutputBuilder("zombie", 10))//optional
+        .mobOutput(new EntityOutputBuilder("villager", 10).spread(new BlockPos(10, 2, 10)))//optional
+        //the block require below the altar block
+        .blockBelow("furnace", { "lit": "true" }) //optional
+        // the sacrifice
+        .sacrifice("pig",2)//optional
+        // the weather requie
+        .weather("clear")//optional
+        // the weather requie
+        .dayTime("any")//optional
 })
 ```
 
