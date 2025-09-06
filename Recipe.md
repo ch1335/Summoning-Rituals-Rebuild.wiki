@@ -30,5 +30,4 @@ NativeEvents.onEvent(AltarPaperToStartEvent, event => {
 //fire when altar is about to finish
 NativeEvents.onEvent(AltarAboutToFinishEvent, event => {
 
-})
-```
+})```
