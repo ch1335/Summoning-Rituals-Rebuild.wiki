@@ -22,6 +22,7 @@ ServerEvents.recipes(event => {
         .dayTime("any")//optional
 })
 ```
+<img width="788" height="958" alt="image" src="https://github.com/user-attachments/assets/bf098c45-bc3d-49de-956c-bf92ce3e05ce" />
 
 ## Event
 
